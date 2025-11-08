@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Online Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="wrap">
+  <div class="card">
+    <div class="top">
+      <h1>Online Quiz</h1>
+      <div class="meta">
+        <div id="qn">1 / 5</div>
+        <div id="timer">60s</div>
+      </div>
+    </div>
+
+    <div class="progress">
+      <div id="progressFill"></div>
+    </div>
+
+    <div id="content">
+      <div id="question">Loading...</div>
+      <div id="options"></div>
+    </div>
+
+    <div class="controls">
+      <button id="restart" class="btn alt">Restart</button>
+      <button id="next" class="btn" disabled>Next</button>
+    </div>
+
+    <div id="resultBox" class="result hide">
+      <div id="finalText"></div>
+      <div id="netText"></div>
+      <div class="result-actions">
+        <button id="playAgain" class="btn">Play Again</button>
+      </div>
+      <div class="saved">Last score: <span id="savedScore">-</span></div>
+    </div>
+  </div>
+</div>
+
+<script src="particles.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+    
